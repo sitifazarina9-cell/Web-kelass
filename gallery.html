@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Gallery</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <h3 class="logo">TreesMPLB1</h3>
+    <div class="menu">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="struktur.html">Struktur</a>
+    </div>
+</nav>
+
+<div class="gallery">
+    <h2>🎀🎀🎀</h2>
+
+    <div class="gallery-grid">
+    <img src="foto1.jpeg" onclick="openImg(this)">
+    <img src="foto2.jpeg" onclick="openImg(this)">
+    <img src="foto3.jpeg" onclick="openImg(this)">
+    <img src="foto4.jpeg" onclick="openImg(this)">
+    <img src="foto5.jpeg" onclick="openImg(this)">
+    <img src="foto6.jpeg" onclick="openImg(this)">
+</div>
+
+<div class="lightbox" id="lightbox" onclick="closeImg()">
+    <span class="close">&times;</span>
+    <img id="lightbox-img">
+</div>
+</div>
+
+<div class="next-page">
+    <a href="struktur.html" class="btn">Lanjut ke Struktur →</a>
+</div>
+<script>
+function openImg(img) {
+    document.getElementById("lightbox").style.display = "flex";
+    document.getElementById("lightbox-img").src = img.src;
+}
+
+function closeImg() {
+    document.getElementById("lightbox").style.display = "none";
+}
+</script>
+</body>
+</html>
